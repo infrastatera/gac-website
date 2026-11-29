@@ -1,0 +1,26 @@
+{
+  "slug": "plate-handles",
+  "order": 2,
+  "title": "Plate Handles",
+  "nav_label": "Plate Handles",
+  "eyebrow": "GAC Collections",
+  "description": "Elevate your design with our premium plate handles, seamlessly blending functionality and sophistication.",
+  "cover_image": "images/categories/plate-handles.jpg",
+  "products": [
+    {
+      "name": "115",
+      "image": "images/products/plate-handles/115.jpg",
+      "tag": "Brass Hardware"
+    },
+    {
+      "name": "125",
+      "image": "images/products/plate-handles/125.jpg",
+      "tag": "Brass Hardware"
+    },
+    {
+      "name": "165",
+      "image": "images/products/plate-handles/165.jpg",
+      "tag": "Brass Hardware"
+    }
+  ]
+}

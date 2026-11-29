@@ -1,0 +1,86 @@
+{
+  "seo_title": "Contact — GAC Door Handles",
+  "seo_description": "Contact GAC Door Handles — offices in Aleppo, Syria, USA and Canada.",
+  "eyebrow": "Reach Out",
+  "title": "Contact Us",
+  "intro": "We'd love to hear from you. Reach out to our team for inquiries, custom orders, or to find your nearest distributor.",
+  "info_blocks": [
+    {
+      "label": "Email",
+      "heading": "Write to Us",
+      "links": [
+        {
+          "text": "gachandles@gmail.com",
+          "url": "mailto:gachandles@gmail.com"
+        }
+      ]
+    },
+    {
+      "label": "WhatsApp",
+      "heading": "Chat with Us",
+      "links": [
+        {
+          "text": "+963 944 334 550",
+          "url": "https://wa.me/963944334550"
+        }
+      ]
+    },
+    {
+      "label": "Office Phone",
+      "heading": "Call Us",
+      "links": [
+        {
+          "text": "+963 21 267 2702",
+          "url": "tel:+963212672702"
+        },
+        {
+          "text": "+963 21 268 7591",
+          "url": "tel:+963212687591"
+        }
+      ]
+    },
+    {
+      "label": "International Offices",
+      "heading": "USA & Canada",
+      "links": [
+        {
+          "text": "🇺🇸 USA: +1 805 304 65 67 (Call & WhatsApp)",
+          "url": "tel:+18053046567"
+        },
+        {
+          "text": "🇨🇦 Canada: +1 514 247 5618 (Call & WhatsApp)",
+          "url": "tel:+15142475618"
+        }
+      ]
+    }
+  ],
+  "social_label": "Follow Us",
+  "social_heading": "Social Media",
+  "locations_title": "Our Locations",
+  "locations": [
+    {
+      "label": "Office Address",
+      "text": "Al Mouhafaza Street\nAleppo, Syria",
+      "phone": "",
+      "note": ""
+    },
+    {
+      "label": "Factory Address",
+      "text": "Industrial Zone, Al Breij\nAleppo, Syria",
+      "phone": "",
+      "note": ""
+    },
+    {
+      "label": "USA Office",
+      "text": "",
+      "phone": "+1 805 304 65 67",
+      "note": "CALL & WHATSAPP"
+    },
+    {
+      "label": "Canada Office",
+      "text": "",
+      "phone": "+1 514 247 5618",
+      "note": "CALL & WHATSAPP"
+    }
+  ]
+}

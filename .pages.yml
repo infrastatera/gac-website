@@ -1,0 +1,124 @@
+# Pages CMS configuration — https://pagescms.org
+# Open https://app.pagescms.org, sign in with GitHub and pick this repository.
+
+media:
+  input: images
+  output: images
+
+content:
+  # ── Product categories (one entry per category page) ─────────────────
+  - name: categories
+    label: Product Categories
+    type: collection
+    path: content/categories
+    format: json
+    filename: "{fields.slug}.json"
+    view:
+      fields: [title, order]
+      default: { sort: order, order: asc }
+    fields:
+      - { name: title, label: Page title, type: string, required: true }
+      - { name: slug, label: Web address (e.g. knobs → knobs.html — lowercase, no spaces), type: string, required: true }
+      - { name: nav_label, label: Name in the menu, type: string, required: true }
+      - { name: order, label: Position in the menu (1 = first), type: number }
+      - { name: eyebrow, label: Small text above the title, type: string }
+      - { name: description, label: Description, type: text }
+      - { name: cover_image, label: Cover image (shown on the homepage), type: image }
+      - name: products
+        label: Products
+        type: object
+        list: true
+        fields:
+          - { name: name, label: Product name / reference, type: string, required: true }
+          - { name: image, label: Photo, type: image, required: true }
+          - { name: tag, label: Small label under the name, type: string, default: Brass Hardware }
+
+  # ── Homepage ──────────────────────────────────────────────────────────
+  - name: home
+    label: Homepage
+    type: file
+    path: content/home.json
+    format: json
+    fields:
+      - { name: seo_title, label: Browser tab / Google title, type: string }
+      - { name: seo_description, label: Google description, type: text }
+      - { name: hero_image, label: Hero background image, type: image }
+      - { name: hero_eyebrow, label: Hero – small text, type: string }
+      - { name: hero_title_line1, label: "Hero – title line 1 (wrap a word in *stars* for gold italic)", type: string }
+      - { name: hero_title_line2, label: Hero – title line 2, type: string }
+      - { name: hero_text, label: Hero – paragraph, type: text }
+      - { name: hero_button_primary, label: Hero – first button, type: string }
+      - { name: hero_button_secondary, label: Hero – second button, type: string }
+      - { name: products_eyebrow, label: Products section – small text, type: string }
+      - { name: products_title, label: Products section – title, type: string }
+      - { name: products_subtitle, label: Products section – subtitle, type: text }
+      - { name: about_eyebrow, label: About – small text, type: string }
+      - { name: about_title, label: About – title, type: string }
+      - { name: about_paragraphs, label: About – paragraphs, type: text, list: true }
+      - { name: about_button, label: About – button, type: string }
+      - { name: about_image, label: About – image, type: image }
+      - { name: finishes_eyebrow, label: Finishes – small text, type: string }
+      - { name: finishes_title, label: Finishes – title, type: string }
+      - { name: finishes_subtitle, label: Finishes – subtitle, type: text }
+      - { name: finishes, label: Finishes list, type: string, list: true }
+
+  # ── Contact page ──────────────────────────────────────────────────────
+  - name: contact
+    label: Contact Page
+    type: file
+    path: content/contact.json
+    format: json
+    fields:
+      - { name: seo_title, label: Browser tab / Google title, type: string }
+      - { name: seo_description, label: Google description, type: text }
+      - { name: eyebrow, label: Small text above the title, type: string }
+      - { name: title, label: Title, type: string }
+      - { name: intro, label: Intro paragraph, type: text }
+      - name: info_blocks
+        label: Contact blocks (left column)
+        type: object
+        list: true
+        fields:
+          - { name: label, label: Small label, type: string }
+          - { name: heading, label: Heading, type: string }
+          - name: links
+            label: Links
+            type: object
+            list: true
+            fields:
+              - { name: text, label: Text shown, type: string }
+              - { name: url, label: "Link (mailto:…, tel:+…, or https://…)", type: string }
+      - { name: social_label, label: Social block – small label, type: string }
+      - { name: social_heading, label: Social block – heading, type: string }
+      - { name: locations_title, label: Locations – title, type: string }
+      - name: locations
+        label: Locations (right column)
+        type: object
+        list: true
+        fields:
+          - { name: label, label: Label, type: string }
+          - { name: text, label: Address (one line per row), type: text }
+          - { name: phone, label: Phone (optional), type: string }
+          - { name: note, label: Small gold note (optional), type: string }
+
+  # ── Site-wide settings (menu logo, footer, social links) ──────────────
+  - name: site
+    label: Site Settings
+    type: file
+    path: content/site.json
+    format: json
+    fields:
+      - { name: site_name, label: Company name, type: string }
+      - { name: logo, label: Logo, type: image }
+      - { name: footer_text, label: Footer description, type: text }
+      - { name: email, label: Email, type: string }
+      - { name: whatsapp_number, label: "WhatsApp number (digits only, e.g. 963944334550)", type: string }
+      - { name: whatsapp_display, label: WhatsApp number as shown, type: string }
+      - { name: office_phone, label: "Office phone (for dialing, e.g. +963212672702)", type: string }
+      - { name: office_phone_display, label: Office phone as shown, type: string }
+      - { name: location, label: Footer address (one line per row), type: text }
+      - { name: footer_city, label: Footer city, type: string }
+      - { name: copyright, label: Copyright line, type: string }
+      - { name: facebook, label: Facebook link, type: string }
+      - { name: instagram, label: Instagram link, type: string }
+      - { name: linkedin, label: LinkedIn link, type: string }

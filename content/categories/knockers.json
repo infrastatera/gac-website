@@ -1,0 +1,26 @@
+{
+  "slug": "knockers",
+  "order": 5,
+  "title": "Knockers",
+  "nav_label": "Knockers",
+  "eyebrow": "GAC Collections",
+  "description": "Welcome guests with our durable knockers, marrying classic design for a lasting impression.",
+  "cover_image": "images/categories/knockers.jpg",
+  "products": [
+    {
+      "name": "144",
+      "image": "images/products/knockers/144.jpg",
+      "tag": "Brass Hardware"
+    },
+    {
+      "name": "148",
+      "image": "images/products/knockers/148.jpg",
+      "tag": "Brass Hardware"
+    },
+    {
+      "name": "55",
+      "image": "images/products/knockers/55.jpg",
+      "tag": "Brass Hardware"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "window-handles",
+  "order": 6,
+  "title": "Window Handles & Accessories",
+  "nav_label": "Window Handles",
+  "eyebrow": "GAC Collections",
+  "description": "Enhance your windows with our ergonomic handles, meticulously crafted for smooth operation and lasting durability.",
+  "cover_image": "images/categories/window-handles.jpg",
+  "products": [
+    {
+      "name": "00",
+      "image": "images/products/window-handles/00.jpg",
+      "tag": "Brass Hardware"
+    },
+    {
+      "name": "144 A",
+      "image": "images/products/window-handles/144-A.jpg",
+      "tag": "Brass Hardware"
+    },
+    {
+      "name": "144 B",
+      "image": "images/products/window-handles/144-B.jpg",
+      "tag": "Brass Hardware"
+    },
+    {
+      "name": "177",
+      "image": "images/products/window-handles/177.jpg",
+      "tag": "Brass Hardware"
+    },
+    {
+      "name": "247",
+      "image": "images/products/window-handles/247.jpg",
+      "tag": "Brass Hardware"
+    },
+    {
+      "name": "387",
+      "image": "images/products/window-handles/387.jpg",
+      "tag": "Brass Hardware"
+    },
+    {
+      "name": "54",
+      "image": "images/products/window-handles/54.jpg",
+      "tag": "Brass Hardware"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="page-hero">
+  <p class="section-eyebrow">{{ page.eyebrow }}</p>
+  <h1>{{ page.title }}</h1>
+  <p>{{ page.description }}</p>
+</div>
+
+<section class="products-section" style="padding-top:4rem">
+  <div id="products-grid" class="products-grid">
+    {% for p in page.products %}
+    <div class="product-card" data-img-src="{{ p.image }}" data-name="{{ p.name }}" data-index="{{ loop.index0 }}">
+      <img src="{{ p.image }}" alt="{{ p.name }}" loading="lazy"
+        onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+      <div class="img-placeholder" style="display:none">
+        <span class="icon">&#10022;</span>
+        <span>{{ p.name }}</span>
+      </div>
+      <div class="product-card-overlay"></div>
+      <div class="product-card-info">
+        <p class="product-card-name">{{ p.name }}</p>
+        {% if p.tag %}<p class="product-card-tag">{{ p.tag }}</p>{% endif %}
+      </div>
+      <div class="product-card-zoom">&#8853;</div>
+    </div>
+    {% else %}
+    <p style="text-align:center;color:var(--text-light);padding:4rem 0;">No products found in this category yet.</p>
+    {% endfor %}
+  </div>
+</section>
+{% endblock %}

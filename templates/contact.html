@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+{% from "macros.html" import social_icons with context %}
+{% block content %}
+<div class="page-hero">
+  <p class="section-eyebrow">{{ page.eyebrow }}</p>
+  <h1>{{ page.title }}</h1>
+  <p>{{ page.intro }}</p>
+</div>
+
+<div class="contact-section">
+  <div class="contact-grid">
+    <div>
+      {% for b in page.info_blocks %}
+      <div class="contact-info-block reveal{% if loop.index0 %} reveal-delay-{{ loop.index0 }}{% endif %}">
+        <span class="contact-label">{{ b.label }}</span>
+        <h3>{{ b.heading }}</h3>
+        {% for l in b.links %}<a href="{{ l.url }}"{% if l.url.startswith('http') %} target="_blank" rel="noopener"{% endif %}>{{ l.text }}</a>
+        {% endfor %}
+      </div>
+      {% endfor %}
+      <div class="contact-info-block reveal reveal-delay-{{ page.info_blocks|length }}">
+        <span class="contact-label">{{ page.social_label }}</span>
+        <h3>{{ page.social_heading }}</h3>
+        <div class="contact-social-links">{{ social_icons() }}</div>
+      </div>
+    </div>
+
+    <div>
+      <div class="contact-right-panel reveal">
+        <h3>{{ page.locations_title }}</h3>
+        {% for loc in page.locations %}
+        <div class="contact-info-block"{% if not loop.last %} style="margin-bottom:2rem"{% endif %}>
+          <span class="contact-label">{{ loc.label }}</span>
+          <p>
+            {% if loc.text %}{{ loc.text | nl2br }}{% endif %}
+            {% if loc.phone %}<a href="tel:{{ loc.phone | replace(' ', '') }}">{{ loc.phone }}</a>{% endif %}
+            {% if loc.note %}<br><small style="color:var(--gold);font-size:0.72rem;letter-spacing:0.1em">{{ loc.note }}</small>{% endif %}
+          </p>
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}

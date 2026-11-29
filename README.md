@@ -1,93 +1,49 @@
 # GAC Door Handles Website
 
-## 📁 File Structure
+The site is built from simple content files and published for free on **GitHub Pages**.
+You edit the content with **Pages CMS**, a free visual editor. No code needed.
+
+## ✏️ Editing the site (Pages CMS)
+
+1. Go to **https://app.pagescms.org** and sign in with GitHub.
+2. Open the **infrastatera/gac-website** repository (branch `main`).
+3. In the left menu you'll find:
+   - **Product Categories**: add, edit, reorder or delete categories and their products (name + photo).
+   - **Homepage**: all homepage text, hero image, about section and finishes list.
+   - **Contact Page**: contact blocks, phone numbers and addresses.
+   - **Site Settings**: logo, footer text, email, WhatsApp, phone, social links.
+   - **Media**: upload and delete images.
+4. Click **Save**. The site rebuilds and goes live in about 1 to 2 minutes.
+
+Tips
+- Upload product photos into `images/products/<category>/` to keep things tidy.
+- In the homepage title, wrap a word in `*stars*` to show it in gold italic.
+- A new category needs a lowercase web address with no spaces (e.g. `door-stoppers`).
+
+## 📁 How it's organized
 
 ```
-gac-website/
-├── index.html              ← Homepage
-├── pull-handles.html       ← Pull Handles page
-├── plate-handles.html      ← Plate Handles page
-├── rose-handles.html       ← Rose Handles page
-├── knobs.html              ← Knobs page
-├── knockers.html           ← Knockers page
-├── window-handles.html     ← Window Handles & Accessories page
-├── contact.html            ← Contact page
-├── css/
-│   └── style.css           ← All styles
-├── js/
-│   ├── main.js             ← Nav, lightbox, animations
-│   └── products.js         ← ⭐ ADD YOUR PRODUCTS HERE
-├── images/
-│   ├── logo.png            ← Your logo
-│   ├── favicon.png         ← Browser tab icon
-│   ├── hero-bg.jpg         ← Homepage hero background
-│   ├── about.jpg           ← About section image
-│   ├── categories/         ← One image per category (shown on homepage)
-│   │   ├── pull-handles.jpg
-│   │   ├── plate-handles.jpg
-│   │   ├── rose-handles.jpg
-│   │   ├── knobs.jpg
-│   │   ├── knockers.jpg
-│   │   └── window-handles.jpg
-│   └── products/           ← ⭐ YOUR PRODUCT IMAGES GO HERE
-│       ├── pull-handles/
-│       ├── plate-handles/
-│       ├── rose-handles/
-│       ├── knobs/
-│       ├── knockers/
-│       └── window-handles/
-├── admin/                  ← Decap CMS (optional visual editor)
-│   ├── index.html
-│   └── config.yml
-└── netlify.toml            ← Netlify settings
+content/                 ← all editable text and product lists (JSON)
+  site.json              ← logo, footer, contact details, social links
+  home.json              ← homepage
+  contact.json           ← contact page
+  categories/*.json      ← one file per product category (with its products)
+templates/               ← page layouts (HTML)
+css/ js/ images/         ← styles, scripts, pictures
+build.py                 ← turns content + templates into the site (_site/)
+.pages.yml               ← Pages CMS configuration
+.github/workflows/       ← builds and publishes to GitHub Pages on every change
 ```
 
----
+## 🖥️ Preview on your computer (optional)
 
-## ➕ HOW TO ADD PRODUCT IMAGES
-
-### Method 1 — Edit the JS file directly (simple, fast)
-
-1. Open `js/products.js` in any text editor (Notepad, VS Code, etc.)
-2. Find the category you want (e.g. `"pull-handles"`)
-3. Add a new line inside its array:
-
-```js
-{ name: "Pull Handle PH-10", image: "images/products/pull-handles/ph-10.jpg" },
+```
+pip install jinja2
+python3 build.py
+python3 -m http.server -d _site 8080   # open http://localhost:8080
 ```
 
-4. Copy your image file to `images/products/pull-handles/ph-10.jpg`
-5. Done! The product will appear on the page automatically.
+## 🌐 Custom domain
 
-### Method 2 — Use the visual CMS (no code needed)
-
-After deploying to Netlify:
-1. Enable **Netlify Identity** in your Netlify dashboard
-2. Enable **Git Gateway** in Identity → Services
-3. Go to `yoursite.com/admin`
-4. Log in and use the visual interface to add/edit products
-
----
-
-## 🚀 HOW TO DEPLOY FOR FREE (Netlify)
-
-1. Go to [netlify.com](https://netlify.com) and create a free account
-2. Click **"Add new site" → "Deploy manually"**
-3. Drag the entire `gac-website` folder onto the page
-4. Your site is live in ~30 seconds!
-5. To connect your custom domain: Site settings → Domain management → Add custom domain
-
-### To update the site later:
-- Make changes to your files
-- Go back to Netlify → Deploys → Drag & drop the folder again
-
----
-
-## 🌐 Estimated Annual Cost
-
-| Item | Cost |
-|------|------|
-| Netlify hosting | **Free** |
-| Custom domain (e.g. Namecheap/OVH) | ~$10–15/year |
-| **Total** | **~$10–15/year** (vs $100 on Durable) |
-
+In the repo on GitHub: **Settings → Pages → Custom domain**. Enter your domain and follow the DNS instructions.
+Hosting is free; you only pay for the domain (~$10–15/year).
