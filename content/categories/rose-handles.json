@@ -1,0 +1,26 @@
+{
+  "slug": "rose-handles",
+  "order": 3,
+  "title": "Rose Handles",
+  "nav_label": "Rose Handles",
+  "eyebrow": "GAC Collections",
+  "description": "Refine your doors with our durable and charming rose handles for timeless elegance and smooth functionality.",
+  "cover_image": "images/categories/rose-handles.jpg",
+  "products": [
+    {
+      "name": "117",
+      "image": "images/products/rose-handles/117.jpg",
+      "tag": "Brass Hardware"
+    },
+    {
+      "name": "167",
+      "image": "images/products/rose-handles/167.jpg",
+      "tag": "Brass Hardware"
+    },
+    {
+      "name": "177",
+      "image": "images/products/rose-handles/177.jpg",
+      "tag": "Brass Hardware"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "pull-handles",
+  "order": 1,
+  "title": "Pull Handles",
+  "nav_label": "Pull Handles",
+  "eyebrow": "GAC Collections",
+  "description": "Discover our stylish and durable pull handles, perfect for adding a touch of elegance to any door.",
+  "cover_image": "images/categories/pull-handles.jpg",
+  "products": [
+    {
+      "name": "109",
+      "image": "images/products/pull-handles/109.jpg",
+      "tag": "Brass Hardware"
+    },
+    {
+      "name": "114 Black",
+      "image": "images/products/pull-handles/114_Black.jpg",
+      "tag": "Brass Hardware"
+    },
+    {
+      "name": "9",
+      "image": "images/products/pull-handles/9.jpg",
+      "tag": "Brass Hardware"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "knobs",
+  "order": 4,
+  "title": "Knobs",
+  "nav_label": "Knobs",
+  "eyebrow": "GAC Collections",
+  "description": "Upgrade your doors with our stylish and functional knobs, crafted for smooth operation and lasting elegance.",
+  "cover_image": "images/categories/knobs.jpg",
+  "products": [
+    {
+      "name": "28",
+      "image": "images/products/knobs/28.jpg",
+      "tag": "Brass Hardware"
+    },
+    {
+      "name": "30",
+      "image": "images/products/knobs/30.jpg",
+      "tag": "Brass Hardware"
+    },
+    {
+      "name": "33",
+      "image": "images/products/knobs/33.jpg",
+      "tag": "Brass Hardware"
+    }
+  ]
+}

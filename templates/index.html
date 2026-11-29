@@ -1,0 +1,65 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="hero">
+  <div class="hero-bg"{% if page.hero_image %} style="background-image:linear-gradient(135deg, rgba(28,28,28,0.88) 0%, rgba(28,28,28,0.5) 60%, rgba(184,150,62,0.15) 100%), url('{{ page.hero_image }}')"{% endif %}></div>
+  <div class="hero-content">
+    <p class="hero-eyebrow">{{ page.hero_eyebrow }}</p>
+    <h1>{{ page.hero_title_line1 | emph }}<br>{{ page.hero_title_line2 | emph }}</h1>
+    <p>{{ page.hero_text }}</p>
+    {% if categories %}<a href="{{ categories[0].slug }}.html" class="btn btn-gold">{{ page.hero_button_primary }}</a>{% endif %}
+    <a href="contact.html" class="btn btn-outline">{{ page.hero_button_secondary }}</a>
+  </div>
+  <div class="hero-scroll">
+    <div class="hero-scroll-line"></div>
+    <span>Scroll</span>
+  </div>
+</section>
+
+<section class="products-section">
+  <div class="products-header reveal">
+    <p class="section-eyebrow">{{ page.products_eyebrow }}</p>
+    <h2 class="section-title">{{ page.products_title }}</h2>
+    <div class="gold-divider"></div>
+    <p class="section-subtitle">{{ page.products_subtitle }}</p>
+  </div>
+  <div class="categories-grid">
+    {% for c in categories %}
+    <a href="{{ c.slug }}.html" class="category-card reveal{% if loop.index0 %} reveal-delay-{{ loop.index0 }}{% endif %}">
+      <img src="{{ c.cover_image }}" alt="{{ c.nav_label }}" onerror="this.parentElement.classList.add('no-img')">
+      <div class="category-card-overlay"></div>
+      <div class="category-card-content">
+        <h3 class="category-card-title">{{ c.title }}</h3>
+        <span class="category-card-link">See More →</span>
+      </div>
+    </a>
+    {% endfor %}
+  </div>
+</section>
+
+<div class="about-strip">
+  <div class="reveal">
+    <p class="section-eyebrow">{{ page.about_eyebrow }}</p>
+    <h2 class="section-title">{{ page.about_title }}</h2>
+    <div class="gold-divider"></div>
+    {% for p in page.about_paragraphs %}<p>{{ p }}</p>
+    {% endfor %}
+    <a href="contact.html" class="btn btn-gold" style="margin-top:1rem">{{ page.about_button }}</a>
+  </div>
+  <div class="about-image reveal reveal-delay-2">
+    <img src="{{ page.about_image }}" alt="{{ page.about_title }}">
+  </div>
+</div>
+
+<section class="finishes-section">
+  <div class="reveal">
+    <p class="section-eyebrow">{{ page.finishes_eyebrow }}</p>
+    <h2 class="section-title">{{ page.finishes_title }}</h2>
+    <div class="gold-divider"></div>
+    <p class="section-subtitle">{{ page.finishes_subtitle }}</p>
+  </div>
+  <div class="finishes-grid reveal reveal-delay-1">
+    {% for f in page.finishes %}<span class="finish-chip">{{ f }}</span>
+    {% endfor %}
+  </div>
+</section>
+{% endblock %}
